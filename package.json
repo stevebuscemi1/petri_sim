@@ -1,0 +1,42 @@
+{
+  "name": "petri_sim",
+  "version": "2.0.0-alpha",
+  "description": "Advanced evolutionary biology simulator with genetic algorithms, AI behaviors, and real-time data visualization",
+  "type": "module",
+  "keywords": [
+    "simulation",
+    "evolution",
+    "genetic-algorithm",
+    "artificial-life",
+    "biology",
+    "typescript",
+    "canvas",
+    "data-visualization",
+    "evolutionary-algorithms",
+    "natural-selection"
+  ],
+  "author": "Petri Sim Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stevebuscemi1/petri_sim.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stevebuscemi1/petri_sim/issues"
+  },
+  "homepage": "https://github.com/stevebuscemi1/petri_sim#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "vite": "^7.2.4"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
